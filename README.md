@@ -1,9 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/hero-dark-mobile.png?v=2">
-  <source media="(max-width: 760px)" srcset="assets/hero-light-mobile.png?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png?v=2">
-  <img src="assets/hero-light.png?v=2" alt="Agustin Gigena — Full Stack .NET developer based in Argentina. 6+ years of experience." width="100%">
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/hero-dark-mobile-v2.png">
+  <source media="(max-width: 760px)" srcset="assets/hero-light-mobile-v2.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-v2.png">
+  <img src="assets/hero-light-v2.png" alt="Agustin Gigena — Full Stack .NET developer based in Argentina. 6+ years of experience." width="100%">
 </picture>
 
 <p align="center">
