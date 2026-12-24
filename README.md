@@ -14,11 +14,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/stats-dark-mobile.png">
-  <source media="(max-width: 760px)" srcset="assets/stats-light-mobile.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.png">
-  <img src="assets/stats-light.png" alt="6+ years of experience, 10+ AWS services, 50+ RugbyEngine users, 22.7% AWS cost savings" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Agustin-Gigena&amp;days=90&amp;area=true&amp;grid=true&amp;radius=16&amp;height=320&amp;bg_color=0a0a0a&amp;border_color=2a2a2a&amp;color=999999&amp;title_color=f0f0f0&amp;line=a78bfa&amp;point=c4b5fd&amp;area_color=2e1065&amp;custom_title=CONTRIBUTION%20ACTIVITY">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Agustin-Gigena&amp;days=90&amp;area=true&amp;grid=true&amp;radius=16&amp;height=320&amp;bg_color=f8f9fa&amp;border_color=e5e7eb&amp;color=666666&amp;title_color=1c1c1c&amp;line=7c3aed&amp;point=a78bfa&amp;area_color=ede9fe&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity over the last 90 days" width="100%">
 </picture>
 
 Full Stack .NET developer with **6+ years** of independent experience and **2 years** at Alephoo. I work across C#, Rust, Android, AWS and CI/CD — building the features users see and the infrastructure that keeps them running.
