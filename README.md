@@ -14,8 +14,8 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Agustin-Gigena&amp;days=90&amp;area=true&amp;grid=true&amp;radius=16&amp;height=320&amp;bg_color=0a0a0a&amp;border_color=2a2a2a&amp;color=999999&amp;title_color=f0f0f0&amp;line=a78bfa&amp;point=c4b5fd&amp;area_color=2e1065&amp;custom_title=CONTRIBUTION%20ACTIVITY">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Agustin-Gigena&amp;days=90&amp;area=true&amp;grid=true&amp;radius=16&amp;height=320&amp;bg_color=f8f9fa&amp;border_color=e5e7eb&amp;color=666666&amp;title_color=1c1c1c&amp;line=7c3aed&amp;point=a78bfa&amp;area_color=ede9fe&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity over the last 90 days" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Agustin-Gigena&amp;days=30&amp;area=true&amp;grid=true&amp;radius=16&amp;height=280&amp;bg_color=0d1117&amp;border_color=30363d&amp;color=8b949e&amp;title_color=e6edf3&amp;line=a78bfa&amp;point=c4b5fd&amp;area_color=2e1065&amp;custom_title=CONTRIBUTION%20ACTIVITY">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Agustin-Gigena&amp;days=30&amp;area=true&amp;grid=true&amp;radius=16&amp;height=280&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;color=57606a&amp;title_color=1f2328&amp;line=7c3aed&amp;point=6d28d9&amp;area_color=ede9fe&amp;custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub contribution activity over the last 30 days" width="100%">
 </picture>
 
 Full Stack .NET developer with **6+ years** of independent experience and **2 years** at Alephoo. I work across C#, Rust, Android, AWS and CI/CD — building the features users see and the infrastructure that keeps them running.
