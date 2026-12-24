@@ -13,15 +13,27 @@
   <a href="https://github.com/sponsors/Agustin-Gigena"><img src="assets/link-sponsors.svg" alt="Sponsor on GitHub" height="38"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 760px)" srcset="assets/stats-dark-mobile.png">
+  <source media="(max-width: 760px)" srcset="assets/stats-light-mobile.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.png">
+  <img src="assets/stats-light.png" alt="6+ years of experience, 10+ AWS services, 50+ RugbyEngine users, 22.7% AWS cost savings" width="100%">
+</picture>
+
 Full Stack .NET developer with **6+ years** of independent experience and **2 years** at Alephoo. I work across C#, Rust, Android, AWS and CI/CD — building the features users see and the infrastructure that keeps them running.
 
 <h2><img src="assets/section-work.png" alt="Selected work" height="40"></h2>
+
+<a href="https://github.com/Agustin-Gigena/JumpVoice"><img src="assets/work-jumpvoice.png" alt="JumpVoice — group voice intercom over a multi-hop mesh for Android" width="100%"></a>
 
 ### [JumpVoice](https://github.com/Agustin-Gigena/JumpVoice)
 
 Group voice intercom over a multi-hop mesh for Android — portable Rust core (UniFFI), Kotlin + Jetpack Compose app, Wi-Fi Direct / BLE / TURN-less P2P transport, Opus audio and end-to-end ChaCha20-Poly1305 encryption.
 
 <img src="assets/tag-rust.svg" alt="Rust" height="24"> <img src="assets/tag-kotlin.svg" alt="Kotlin" height="24"> <img src="assets/tag-android.svg" alt="Android" height="24">
+
+<a href="https://github.com/Agustin-Gigena/clavely"><img src="assets/work-clavely.svg" alt="Clavely — secret broker for coding agents" width="100%"></a>
 
 ### [Clavely](https://github.com/Agustin-Gigena/clavely)
 
@@ -73,6 +85,11 @@ Led the infrastructure and security team, managed 10+ AWS services, automated CI
 **Independent** — Full Stack Developer · *2020 — Present*  
 6+ years designing and shipping .NET applications and automation tools, including RugbyEngine (50+ active users), JumpVoice, Clavely and devcontainer-features.
 
----
-
-Full profile, certifications and contact: [agigena.com](https://agigena.com)
+<p align="center">
+  <a href="https://agigena.com">
+    <picture>
+      <source media="(max-width: 760px)" srcset="assets/cta-agigena-mobile.png">
+      <img src="assets/cta-agigena.png" alt="Full profile, certifications and contact at agigena.com" width="100%">
+    </picture>
+  </a>
+</p>
